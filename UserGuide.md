@@ -1,5 +1,7 @@
 # UserGuide  
 
+## Local Game  
+
 | Key | Action |
 |-----|--------|
 | Left / Right | Move |
